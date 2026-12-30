@@ -42,7 +42,6 @@ public class CommonClass {
 			Items.CARROT,
 			Items.APPLE,
 			Items.CHORUS_FRUIT,
-			Items.PUFFERFISH,
 			Items.TROPICAL_FISH,
 			Items.COD,
 			Items.SALMON,
@@ -58,7 +57,7 @@ public class CommonClass {
 
 	public static final Set<Item> MAX_STACK_FOODS = Set.of(
 			Items.DRIED_KELP,
-			Items.POISONOUS_POTATO,
-			Items.SPIDER_EYE
+			Items.SPIDER_EYE,
+			Items.PUFFERFISH
 	);
 }
