@@ -3,14 +3,10 @@
 
 # Worldline Beta #
 
-This Minecraft mod overhauls modern versions to play and feel more like early alpha/beta versions. A lot of what this mod does is cut down the fat, and turn the game back into more of a pure survival sandbox experience. Less driven by extrinsic motivation (kill dragon, get elytra, get wealth) and more driven by intrinsic motivation (i want to build x/y/z, i want to try this). 
-
-Part of that is also cutting down on gear progression. In vanilla you can spend dozens of hours getting a fully enchanted netherite armor set, and then lose it all by falling in the end void. The most you'll ever lose here is a full set of unenchanted diamond armor, something you can recoup in about an hour.
-
-(I have no experience modding Minecraft so bear with me while I learn the ropes.)
+This Minecraft mod overhauls modern versions to play and feel more like early beta versions. Where the world is deserted and lonely, and gear progression ends not long after you create the world.
 
 # Changes #
-An exhaustive list of changes this mod has. Most of these can be configured, although I'm designing around the default configurations.
+An exhaustive list of changes this mod has. 
 
 **General:**
  - [x] Beds can no longer skip the night (gamerule)
@@ -24,7 +20,7 @@ An exhaustive list of changes this mod has. Most of these can be configured, alt
   - [ ] Poisonous foods and dried kelp are no longer edible, and have their stack size unaltered
 
 **Enchantment / Brewing / XP / Beacon rework:**
- - [ ] Enchantments removed from the game
+ - [ ] Enchantments made unobtainable
  - [ ] XP removed from the game
  - [ ] Make luck effect also function like Looting and Fortune
  - [ ] Nether wart/awkward potion is no longer needed to brew potions
@@ -64,22 +60,30 @@ An exhaustive list of changes this mod has. Most of these can be configured, alt
 
 **Worldgen:**
  - Overworld
-   - [ ] Villages no longer spawn
-   - [ ] Make terrain more fantastical, like old beta generation
-   - [ ] Reduced biome size
-   - [ ] Strongholds libraries replaced with potion rooms
+   - [ ] Villages no longer generate
+   - [ ] Pillager outposts no longer generate
+   - [ ] Woodland mansions no longer generate
+   - [ ] Shipwrecks no longer generate
+   - [ ] Camp structures are replaced with small obelisks with a lodestone and no loot. 
+   - [ ] Possible camp/obelisk biome locations are changed to: Bamboo jungle, Cherry grove, Dappled forest, Flower forest, Pale garden, Mangrove swamp, Windswept forest, Mushroom fields, Meadow, Old growth spruce taiga, Windswept savanna, Badlands 
+   - [ ] Terrain is more fantastical and less realistic, similar to old beta terrain
+   - [ ] Stronghold libraries replaced with potion rooms
  - The Nether
+   - [ ] Bastions no longer generate
+   - [ ] Nether fortresses no longer generate
    - [ ] Ancient debris is slightly more common
  - The End
    - [ ] Only small end islands generate outside the central island area, and no end cities generate (making elytra unobtainable)
    - [ ] Central end island is much larger, and is surrounded by end barrens (with chorus fruit)
 
  **Archaeology:**
-- [ ] Added End Sand and Suspicious End Sand, containing loot from end structures (armor trims, etc)
+- [ ] Added End Sand and Suspicious End Sand
 - [ ] Removed junk items (gold nuggets)
 - [ ] Sniffer eggs can be dug up anywhere in the overworld
 - [ ] Nether wart obtainable in the nether
 - [ ] Blobs of suspicious sand/gravel/end sand generate in the overworld, nether and end respectively
+- [ ] Items that are unobtainable due to their structure being removed are now obtainable through archaeology.
+- [ ] Can dig up new "Map in a bottle"
 
 **Mobs:**
  - [x] Phantoms no longer spawn (gamerule)
@@ -89,6 +93,8 @@ An exhaustive list of changes this mod has. Most of these can be configured, alt
  - [ ] Zombie villagers may drop emeralds and explorer maps
  - [x] Small sulfur cubes drop slimeballs
  - [x] Withers drop 5-7 netherite scrap instead of a nether star, and one of two nether armor trims
+ - [ ] Wither Skeletons spawn in the soul sand valley
+ - [ ] Blazes spawn near the lava sea in the nether
  - [x] Blazes always drop one rod
  - [x] Ghasts always drop one tear
  - [ ] Sniffers dig up all seed types and vegetables, nether wart in the nether, and chorus fruit in the end
@@ -106,6 +112,8 @@ An exhaustive list of changes this mod has. Most of these can be configured, alt
  - [ ] Torchflowers and pitcher pods are now a light source
 
 **Items & crafting:**
+ - [ ] Added "Map in a bottle". Can be thrown to obtain a random explorer map
+ - [ ] Biome camp maps renamed to obelisk maps
  - [ ] Beacons are crafted with a netherite ingot instead of a nether star
  - [ ] Diorite/andesite/granite can be crafted into cobblestone
  - [ ] Diamond equipment is no longer upgradable to netherite
